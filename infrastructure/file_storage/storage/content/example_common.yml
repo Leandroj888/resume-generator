@@ -1,0 +1,30 @@
+name: Example John Doe
+
+contact:
+  location: São Paulo - SP - Brazil
+  email: john.doe@example.com
+  linkedin: linkedin.com/in/johndoe
+
+languages:
+  - label: Portuguese
+    level: Native
+  - label: English
+    level: Advanced
+
+education:
+  - degree: Postgraduate in Software Architecture
+    institution: Example University
+    year: 2015
+  - degree: Bachelor's in Computer Science
+    institution: Tech University
+    year: 2012
+
+experiences:
+  - id: examplecorp
+    label: ExampleCorp
+    role: Back-end Software Engineer
+    period: 2020 - Present
+  - id: techsolutions
+    label: Tech Solutions
+    role: Software Developer
+    period: 2014 - 2020

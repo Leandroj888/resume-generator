@@ -1,0 +1,62 @@
+.main {
+    padding: 0rem;
+}
+            
+.stAppHeader {
+    left: unset !important;
+    align-items: end !important;
+    width: unset !important;
+    display: none !important;
+}
+            
+.stMainBlockContainer {
+    padding: 0rem !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+}
+        
+.st-key-pdf_select label {
+    display: none !important;
+}
+            
+.stVerticalBlock {
+    gap: 5px;
+} 
+            
+input[type="checkbox"] {
+    display: none !important;
+}
+            
+.st-key-preview-box{
+    height: 50 !important;
+} 
+
+.st-key-HEIGHT {
+    display: none !important;
+}          
+
+        
+button {
+    background-color: #2563eb;
+    color: white;
+    border-radius: 6px;
+    border: none;
+    padding: 0.4rem 0.8rem;
+}
+
+button:hover {
+    background-color: #1e40af;
+    color: white;
+}     
+
+button p {
+    margin: 0;
+    line-height: 1;
+}
+
+button span {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: unset !important;
+}

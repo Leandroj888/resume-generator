@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "photo_not_found"
+msgstr "Photo not found in path: %(path)s"
+
+msgid "topic_ignored_file_not_found"
+msgstr "The Topic %(topic)s was ignored because the file %(file)s was not found."
+
+msgid "common_format_invalid"
+msgstr "The common file is invalid or does not contain the required 'name' key. File: %(file)s"
+
+msgid "specifies_format_invalid"
+msgstr "The specification file is invalid. The required 'header.title' section was not found. File: %(file)s"
+
+msgid "topic_not_found"
+msgstr "The translation for section '%(section)s' was not found in the Topics. File being processed '%(file)s'."
+
+msgid "section_not_found"
+msgstr "The required section '%(section)s' was not found. File being processed '%(file)s'."
+
+msgid "process_completed"
+msgstr "Process completed successfully!" 
+
+# UI
+
+msgid "page_title"
+msgstr "Resume Generator"
+
+msgid "your_name"
+msgstr "YOUR NAME HERE"
+
+msgid "your_title"
+msgstr "YOUR JOB TITLE HERE"
+
+msgid "select_file"
+msgstr "Select File"
+
+msgid "download_pdf"
+msgstr "Download PDF"
+
+msgid "button_picture"
+msgstr "Add Photo"
+
+msgid "from_picture"
+msgstr "Source"
+
+msgid "from_picture_upload"
+msgstr "File"
+
+msgid "from_picture_cam"
+msgstr "Camera"
+
+msgid "send_picture"
+msgstr "Upload a File"
+
+msgid "take_picture"
+msgstr "Capture image using the Camera"
+
+msgid "name"
+msgstr "Name"
+
+msgid "process"
+msgstr "Process"
+
+msgid "all_field_required"
+msgstr "All fields are required!"
+
+msgid "button_delete"
+msgstr "Delete File"
+
+msgid "confimation_delete"
+msgstr "Do you really want to delete this file?"
+
+msgid "confirm"
+msgstr "Confirm"
+
+msgid "cancel"
+msgstr "Cancel"
+
+msgid "button_specialization"
+msgstr "Add Specialization"
+
+msgid "select_topic"
+msgstr "Select Topic"
+
+msgid "button_topic"
+msgstr "Add Topic"
+
+msgid "button_generate"
+msgstr "Generate Curriculum"
+
+msgid "process_routine"
+msgstr "Routine processed successfully"
+
+msgid "change_language"
+msgstr "Change Language"
+
+msgid "english"
+msgstr "English"
+
+msgid "brazilian"
+msgstr "Brazilian Portuguese"

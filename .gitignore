@@ -1,0 +1,63 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test / coverage
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+pytest_cache/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# mypy / type checking
+.mypy_cache/
+.dmypy.json
+
+infrastructure/file_storage/storage/content/*
+!infrastructure/file_storage/storage/content/example*
+
+infrastructure/file_storage/storage/processed/*
+!infrastructure/file_storage/storage/processed/example*
+
+infrastructure/file_storage/storage/assets/*
+!infrastructure/file_storage/storage/assets/example*
+
+infrastructure/file_storage/storage/topics/*
+!infrastructure/file_storage/storage/topics/example*
+
+tests/*
+pytest.ini

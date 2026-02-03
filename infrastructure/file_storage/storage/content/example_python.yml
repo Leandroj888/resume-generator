@@ -1,0 +1,67 @@
+header:
+  title: Back-end Software Engineer — Python
+
+summary: 
+  description: Back-end Software Engineer with solid experience in system modernization and integrations, primarily working with Python in corporate environments. Strong application of DDD, Hexagonal Architecture, and SOLID principles. Experience with proprietary frameworks and complementary work with FastAPI, Java (Spring Boot), and PHP (Symfony), in addition to microservices and AWS.
+
+skills:
+  - label: Languages
+    items:
+      - Python (primary)
+      - Java
+      - PHP
+  - label: Frameworks
+    items:
+      - FastAPI
+      - Django
+      - Spring Boot
+      - Symfony
+  - label: Architecture
+    items:
+      - DDD
+      - Hexagonal Architecture
+      - SOLID
+      - Clean Code
+  - label: Cloud & DevOps
+    items:
+      - AWS
+      - Docker
+      - Kubernetes
+  - label: Messaging
+    items:
+      - Apache Kafka
+  - label: Testing
+    items:
+      - JUnit
+      - PHPUnit
+
+experience_details:
+  - id: examplecorp
+    items:
+      - "Development of backend services using Java and Spring Boot."
+      - "Application of DDD and architectural best practices."
+      - "System integrations using cloud services."
+      - "Writing unit and integration tests."
+      - "Containerization of applications with Docker."
+  - id: techsolutions
+    items:
+      - "Development of internal systems and automation tools."
+      - "Integration between legacy and modern systems."
+      - "Technical documentation and team support."
+
+courses:
+  - label: FastAPI
+    items:
+      - REST APIs
+      - Security
+      - Microservices
+  - label: Apache Kafka
+    items:
+      - Fundamentals
+      - Producers
+      - Consumers
+  - label: Architecture
+    items:
+      - SOLID
+      - Design Patterns
+      - Refactoring

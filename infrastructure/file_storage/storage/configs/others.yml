@@ -1,0 +1,7 @@
+LineStyle:
+  spaceBefore: 0
+  spaceAfter: 8
+  width: "100%"
+  thickness: 1
+  lineCap: "round"
+  color: "#265E33"

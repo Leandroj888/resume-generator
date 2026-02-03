@@ -1,0 +1,106 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt_BR\n"
+
+msgid "photo_not_found"
+msgstr "Foto não encontrada no caminho: %(path)s"
+
+msgid "topic_ignored_file_not_found"
+msgstr "O tópico %(topic)s foi ignorado porque o arquivo %(file)s não pôde ser encontrado."
+
+msgid "common_format_invalid"
+msgstr "O arquivo common é inválido ou não contém a chave obrigatória 'name'. Arquivo: %(file)s"
+
+msgid "specifies_format_invalid"
+msgstr "O arquivo de especificação é inválido. A seção obrigatória 'header.title' não foi encontrada. Arquivo: %(file)s"
+
+msgid "topic_not_found"
+msgstr "A tradução para a seção '%(section)s' não foi encontrada nos tópicos. Arquivo sendo processado '%(file)s'."
+
+msgid "section_not_found"
+msgstr "A seção necessária '%(section)s' não foi encontrada. Arquivo sendo processado '%(file)s'"
+
+msgid "process_completed"
+msgstr "Processo Finalizado com sucesso!" 
+
+
+#UI
+
+msgid "page_title"
+msgstr "Gerador de Curriculum"
+
+msgid "your_name"
+msgstr "SEU NOME AQUI"
+
+msgid "your_title"
+msgstr "SEU CARGO AQUI"
+
+msgid "select_file"
+msgstr "Selecionar o Arquivo"
+
+msgid "download_pdf"
+msgstr "Baixar o PDF"
+
+msgid "button_picture"
+msgstr "Adicionar foto"
+
+msgid "from_picture"
+msgstr "Forma"
+
+msgid "from_picture_upload"
+msgstr "Arquivo"
+
+msgid "from_picture_cam"
+msgstr "Câmera"
+
+msgid "send_picture"
+msgstr "Enviar um Arquivo"
+
+msgid "take_picture"
+msgstr "Capturar imagem pela Câmera"
+
+msgid "name"
+msgstr "Nome"
+
+msgid "process"
+msgstr "Processar"
+
+msgid "all_field_required"
+msgstr "Todos os campos são obrigatórios!"
+
+msgid "button_delete"
+msgstr "Excluir o Arquivo"
+
+msgid "confimation_delete"
+msgstr "Deseja realmente excluir este arquivo?"
+
+msgid "confirm"
+msgstr "Confirmar"
+
+msgid "cancel"
+msgstr "Cancelar"
+
+msgid "button_specialization"
+msgstr "Incluir Especialização"
+
+msgid "select_topic"
+msgstr "Selecionar o Tópico"
+
+msgid "button_topic"
+msgstr "Incluir Tópico"
+
+msgid "button_generate"
+msgstr "Gerar Curriculum"
+
+msgid "process_routine"
+msgstr "Rotina processada com sucesso"
+
+msgid "change_language"
+msgstr "Mudar Idioma"
+
+msgid "english"
+msgstr "Inglês"
+
+msgid "brazilian"
+msgstr "Portugês Brasileiro"

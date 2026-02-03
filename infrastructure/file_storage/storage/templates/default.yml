@@ -1,0 +1,27 @@
+summary:
+  pattern: "{{description}}"
+  style: BodyStyle
+
+skills:
+  pattern: "<b>{{label}}:</b> {{items|join(', ')}}<br/>"
+  style: BodyStyle
+
+experiences:
+  pattern: "<b>{{role}}</b> — {{company}} ({{period}})<br/>"
+  style: ExperienceStyle
+  experience_details:
+    connection: id
+    pattern: "{{items|map('• {}')|join('<br/>')}}"
+    style: BulletsStyle
+
+education:
+  pattern: "<b>{{degree}}:</b> {{institution}} ({{year}})<br/>"
+  style: BodyStyle
+
+courses:
+  pattern: "<b>{{label}}:</b> {{items|join(', ')}}<br/>"
+  style: BodyStyle
+
+languages:
+  pattern: "<b>{{label}}:</b> {{level}}<br/>"
+  style: BodyStyle

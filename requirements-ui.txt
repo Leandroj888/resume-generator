@@ -1,0 +1,6 @@
+streamlit>=1.31
+streamlit-antd-components>=0.3.2
+streamlit-ace>=0.1.1
+streamlit-pdf>=1.53.0
+streamlit-js-eval>=1.0.0
+st-clickable-images>=0.0.3

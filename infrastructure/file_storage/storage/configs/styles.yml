@@ -1,0 +1,38 @@
+NameStyle:
+  fontSize: 18
+  leading: 22
+  textColor: "#000000"
+  spaceAfter: 6
+  fontName: Helvetica-Bold
+
+TitleStyle:
+  fontSize: 10
+
+SocialStyle:
+  fontSize: 9
+  textColor: "#757575"
+
+TopicStyle:
+  fontSize: 16
+  leading: 14
+  spaceBefore: 10
+  spaceAfter: 10
+  textColor: "#265E33"
+  spaceAfter: 5
+  fontName: Helvetica-Bold
+
+BodyStyle:
+  fontSize: 10
+  leading: 14
+  leftIndent: 12
+
+ExperienceStyle:
+  fontSize: 10
+  spaceBefore: 10
+  leftIndent: 12
+
+BulletsStyle:
+  fontSize: 10
+  spaceBefore: 3
+  spaceAfter: 10
+  leftIndent: 24
