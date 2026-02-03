@@ -1,5 +1,7 @@
 # 📄 Curriculo — Gerador de Currículos em PDF
 
+![alt text](doc_assets/bemvindo.png)
+
 Gerador simples de currículos em PDF, com foco em **facilidade de uso**, **personalização** e **reutilização**. Todo o conteúdo é configurado por arquivos YAML e pode ser manipulado pela interface gráfica, sem necessidade de conhecimento técnico aprofundado.
 
 A proposta do projeto é permitir que qualquer pessoa consiga montar currículos profissionais em diferentes idiomas, com estruturas variadas, reaproveitando dados e mantendo tudo organizado — **sem editar código**.
@@ -177,7 +179,7 @@ Ela funciona no navegador e permite criar, editar e organizar seus currículos s
 
 | Ação | O que faz | Quando usar |
 |------|-----------|------------|
-| 🌐 **Mudar idioma** | Alterna a interface entre português e inglês | Sempre que quiser usar em outro idioma |
+| <img src="presentation/assets/interface_language_pt_br.png" width="12" />  **Mudar idioma** | Alterna a interface entre português e inglês | Sempre que quiser usar em outro idioma |
 | 📂 **Criar Topics** | Cria um novo arquivo de estrutura para um idioma | Antes de criar um novo idioma (ex: espanhol) |
 | 📚 **Criar Especialidade** | Cria um novo arquivo de especialização (ex: Java, Python) | Quando quer um currículo focado em uma área diferente |
 | 🖼️ **Adicionar Foto** | Envia uma foto de perfil | Para incluir sua foto no currículo |
@@ -349,15 +351,7 @@ courses:
 - Mantenha a indentação com **espaços** (nunca use Tab)
 - Textos entre aspas devem estar com `"aspas"`
 
----
-
-## 🚀 Passo a passo para primeiro uso (versão técnica)
-
-
-
----
-
-### 6. Templates
+### Templates
 
 Atualmente o projeto suporta apenas o template `default`.
 
@@ -385,7 +379,7 @@ Cada seção:
 
 ---
 
-### 7. Filtros disponíveis no template
+### Filtros disponíveis no template
 
 - `join(separator)`
 - `prefix(separator)`
@@ -408,7 +402,7 @@ Cada seção:
 
 ---
 
-### 8. Geração e localização dos PDFs
+### Geração e localização dos PDFs
 
 Os arquivos PDF gerados ficam em:
 
@@ -420,7 +414,7 @@ Cada combinação de idioma + especialidade gera um PDF diferente.
 
 ---
 
-### 9. Observação sobre o mapeamento de pastas na interface
+### Observação sobre o mapeamento de pastas na interface
 
 Atualmente existe uma limitação conhecida:
 

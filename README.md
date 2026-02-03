@@ -1,5 +1,7 @@
 # 📄 Curriculo — PDF Resume Generator
 
+![alt text](doc_assets/helcome.png)
+
 A simple PDF resume generator focused on **ease of use**, **customization**, and **reusability**. All content is configured via YAML files and can be edited through a web interface, requiring no advanced technical knowledge.
 
 The goal of this project is to enable anyone to create professional resumes in different languages, with varied structures, reusing data and keeping everything organized — **without editing code**.
@@ -177,7 +179,7 @@ It works in your browser and allows you to create, edit, and organize your resum
 
 | Action | What it does | When to use |
 |--------|-----------|------------|
-| 🌐 **Change language** | Switches the interface between Portuguese and English | Whenever you want to work in another language |
+| <img src="presentation/assets/interface_language_en.png" width="12" /> **Change language** | Switches the interface between Portuguese and English | Whenever you want to work in another language |
 | 📂 **Create Topics** | Creates a new structure file for a language | Before creating a new language (e.g., Spanish) |
 | 📚 **Create Specialization** | Creates a new specialization file (e.g., Java, Python) | When you want a resume focused on a different area |
 | 🖼️ **Add Photo** | Uploads a profile picture | To include your photo in the resume |
@@ -351,11 +353,7 @@ courses:
 
 ---
 
-## 🚀 Step-by-Step for First Use (Technical Version)
-
----
-
-### 6. Templates
+### Templates
 
 Currently the project supports only the `default` template.
 
@@ -383,7 +381,7 @@ Each section:
 
 ---
 
-### 7. Available Filters in Templates
+### Available Filters in Templates
 
 - `join(separator)`
 - `prefix(separator)`
@@ -406,7 +404,7 @@ Each section:
 
 ---
 
-### 8. Generating and Locating PDFs
+### Generating and Locating PDFs
 
 Generated PDF files are located in:
 
@@ -418,7 +416,7 @@ Each combination of language + specialization generates a different PDF.
 
 ---
 
-### 9. Note on Folder Mapping in the Interface
+### Note on Folder Mapping in the Interface
 
 There's a known limitation:
 
